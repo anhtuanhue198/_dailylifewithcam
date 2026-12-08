@@ -10,11 +10,15 @@
 */
 
 const playlist = [
-
+    {
+        id: "XmTLFtbv0Oo",
+        title: "Để tôi ôm Em bằng giai điệu này",
+       
+    },
     {
         id: "pyGU-UudvrM",
         title: "I Thought I Saw Your Face Today",
-        artist: "She & Him"
+        
     },
 
     // ADD MORE SONGS HERE
@@ -22,12 +26,12 @@ const playlist = [
     // {
     //     id: "YOUTUBE_VIDEO_ID",
     //     title: "Song Name",
-    //     artist: "Artist Name"
+    //      "Artist Name"
     // },
     {
     id: "q4Y9OZp9TlU",
-    title: "Tên bài hát",
-    artist: "Tên nghệ sĩ"
+    title: "Một ngày nào đó",
+    
 },
 ];
 
